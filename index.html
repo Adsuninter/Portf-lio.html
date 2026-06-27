@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+    
+
+
+</head>
+<body>
+    <!--Cabeçalho do Site-->
+    <header>
+        <div class="logo">
+            <h2>Meu Portfolio</h2>
+        </div>
+
+        <nav>
+            <ul class="menu">
+                <li><a href="#sobre">Sobre Mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+
+        <button id="temaBtn"> Tema </button>
+    </header>
+    <!--hero-->
+    <section class="hero">
+        <h1>Olá, eu sou</h1>
+        <h2>Monique Brito Lima</h2>
+
+        <p>Desenvolvedora web em formação</p>
+
+    </section>
+    <!--sobre mim-->
+    <section id="sobre">
+        <h2>Sobre Mim</h2>
+
+        <p>Sou estudante de Análise e Desenvolvimento de sistema no Centro Universitário UNINTER e tenho grande interesse pela área de tecnologia.
+           Atualmente estou estudando HTML, CSS, JavaScript e MySQL, buscando desenvolver e ampliar meus conhecimentos em desenvolvimento web.
+            Este portfólio apresenta um pouco da minha formação, das minhas habilidades e dos projetos desenvolvidos durante minha trajetória acadêmica.</p>
+    
+        <h3>Hobbies</h3>
+
+        <ul>
+            <li>Ouvir músicas</li>
+            <li>Tocar Piano</li>
+            <li>Programação</li>
+            <li>Leitura</li>
+            <li>Costurar</li>
+            
+        </ul>
+    </section>
+    <!--Seção Formação-->
+    <section id="formacao">
+        <h2>Formação</h2>
+
+        <div class="card">
+            <h3>Graduação</h3>
+            <p>Análise e Desenvolvimento de Sistemas</p>
+            <p>Centro Universitário UNINTER</p>
+            <p>Em andamento</p>
+
+        </div> 
+        <div class="card">
+            <h3>Cursos</h3>
+            <p>Html, CSS, JavaScript, Mysql</p>
+        </div>
+        <div class="card">
+            <h3>Idiomas</h3>
+            <p>Português (Nativo)</p>
+            <p>Inglês (Básico)</p>
+        </div>
+    </section>
+    <!--Portólio-->
+    <section id="portfolio">
+        <h2>Portfólio</h2>
+
+        <div class="projetos">
+
+            <div class="projeto">
+                <h3>📱Projeto ONG</h3>
+                <p>Aplicativo desenvolvido para divulgação de projeto social</p>
+                <a href="#" target="_blank">Ver Projeto</a>
+            </div>
+
+            <div class="projeto">
+                <h3>💻Site Institucional</h3>
+                <p>Website desenvolvido em html,CSS.</p>
+                <a href="#" target="_blank">Ver Projeto</a>
+            </div>
+
+            <div class="projeto">
+                <h3>🗄Sistema de Cadastro</h3>
+                <p>Projeto acadêmico utilizando Mysql.</p>
+                <a href="#" target="_blank">Ver Projeto</a>
+            </div>
+        </div>
+    </section>
+    <!--Formulários de Contato-->
+
+    <section id="contato">
+        <h2>Contato</h2>
+
+        <form id="formContato">
+
+        <input 
+        type="text"
+        id="nome"
+        placeholder="Digite seu nome"
+        required>
+
+        <input 
+        type="email"
+        id="email"
+        placeholder="Digite seu e-mail"
+        required>
+
+        <textarea
+        id="mensagem"
+        placeholder="Digite sua mensagem" required></textarea>
+
+        <button type="submit">Enviar Mensagem</button>
+        </form>
+        <h3>Meus Contatos</h3>
+        <p>📧Estudante@gmail.com</p>
+        <p>📱(99) 999663041</p>
+        <p>📍Brasil - BR</p>
+
+    </section>
+    <!--Rodapé-->
+    <footer>
+        <p>© 2026 - Monique Brito Lima</p>
+        <p>GitHub
+            LinkedIn
+        </p>
+    </footer>
+
+    <a href="#" class="topo">↑</a>
+
+    <script src="JS/script.js"></script>
+    
+</body>
+</html>
